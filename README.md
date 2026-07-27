@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Welcome to My Digital Workspace
 
-<!--
-**Rdoliya/Rdoliya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+██████╗ ██████╗  ██████╗ ██╗     ██╗██╗   ██╗ █████╗
+██╔══██╗██╔══██╗██╔═══██╗██║     ██║╚██╗ ██╔╝██╔══██╗
+██████╔╝██║  ██║██║   ██║██║     ██║ ╚████╔╝ ███████║
+██╔══██╗██║  ██║██║   ██║██║     ██║  ╚██╔╝  ██╔══██║
+██║  ██║██████╔╝╚██████╔╝███████╗██║   ██║   ██║  ██║
+╚═╝  ╚═╝╚═════╝  ╚═════╝ ╚══════╝╚═╝   ╚═╝   ╚═╝  ╚═╝
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+OS............. Windows 11
+Kernel......... MirAI AI Builder Track
+User........... Rishyup Doliya
+Education...... B.Tech Computer Science
+Role........... AI / ML Developer
+Languages...... Python | C++ | SQL | Java
+Frameworks..... Streamlit | Scikit-Learn | Pandas
+AI Stack....... Gemini API | Pollinations AI
+Database....... MySQL
+Tools.......... Git | GitHub | VS Code | Google Colab
+Focus.......... AI Engineering | Machine Learning
+Projects....... AI Chatbots | Image Generation | Data Science
+Status......... Learning • Building • Shipping
+Hobbies........ Coding | Gaming | AI Research
+Location....... India
+Contact........ <rishyup.doliya@gmail.com>
+
+> SYSTEM STATUS
+> AI CORE............... ONLINE
+> LEARNING.............. ACTIVE
+> BUILDING PROJECTS..... YES
+> COFFEE LEVEL.......... ██████████ 100%
+```
