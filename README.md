@@ -34,6 +34,18 @@ Contact........ rishyup.doliya@gmail.com
 > COFFEE LEVEL.......... ██████████ 100%
 ```
 
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rdoliya\&show_icons=true\&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rdoliya\&layout=compact\&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Rdoliya\&theme=tokyonight)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rdoliya\&theme=tokyo-night)
+
+---
+
 ## ⚡ Tech Stack
 
 <p align="left">
@@ -123,5 +135,6 @@ NLP-based sentiment classification system built with Python and machine learning
 
 ---
 
+![Visitors](https://komarev.com/ghpvc/?username=Rdoliya\&color=blueviolet)
 
 > *“Turning AI ideas into real-world applications, one project at a time.”*
