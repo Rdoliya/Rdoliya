@@ -34,18 +34,6 @@ Contact........ rishyup.doliya@gmail.com
 > COFFEE LEVEL.......... ██████████ 100%
 ```
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rdoliya\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rdoliya\&layout=compact\&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Rdoliya\&theme=tokyonight)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rdoliya\&theme=tokyo-night)
-
----
-
 ## ⚡ Tech Stack
 
 <p align="left">
