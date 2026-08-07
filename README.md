@@ -3,7 +3,7 @@
 <h3 align="center">AI & Data Science Undergraduate | Machine Learning • NLP • Data Analytics</h3>
 
 <p align="center">
-  <a href="[https://linkedin.com/in/rishyup-doliya](https://www.linkedin.com/in/rishyup-doliya-833b352b0/)"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="[[https://linkedin.com/in/rishyup-doliya](https://www.linkedin.com/in/rishyup-doliya-833b352b0/)](https://www.linkedin.com/in/rishyup-doliya-833b352b0/)"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:rishyup.doliya@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/Rdoliya"><img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
