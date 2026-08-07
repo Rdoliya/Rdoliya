@@ -1,5 +1,5 @@
 # 👋 Welcome to My Digital Workspace
-
+'''text 
 ██████╗ ██████╗  ██████╗ ██╗     ██╗██╗   ██╗ █████╗
 ██╔══██╗██╔══██╗██╔═══██╗██║     ██║╚██╗ ██╔╝██╔══██╗
 ██████╔╝██║  ██║██║   ██║██║     ██║ ╚████╔╝ ███████║
@@ -31,7 +31,7 @@ Contact........ rishyup.doliya@gmail.com
 > BUILDING PROJECTS..... YES
 > RESEARCH MODE.......... ENABLED
 > COFFEE LEVEL.......... ██████████ 100%
-
+'''
 
 <h1 align="center">Hi there, I'm Rishyup Doliya 👋</h1>
 <h3 align="center">AI & Data Science Undergraduate | Machine Learning • NLP • Data Analytics</h3>
