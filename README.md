@@ -1,37 +1,3 @@
-# 👋 Welcome to My Digital Workspace
-'''text 
-██████╗ ██████╗  ██████╗ ██╗     ██╗██╗   ██╗ █████╗
-██╔══██╗██╔══██╗██╔═══██╗██║     ██║╚██╗ ██╔╝██╔══██╗
-██████╔╝██║  ██║██║   ██║██║     ██║ ╚████╔╝ ███████║
-██╔══██╗██║  ██║██║   ██║██║     ██║  ╚██╔╝  ██╔══██║
-██║  ██║██████╔╝╚██████╔╝███████╗██║   ██║   ██║  ██║
-╚═╝  ╚═╝╚═════╝  ╚═════╝ ╚══════╝╚═╝   ╚═╝   ╚═╝  ╚═╝
-
-OS............. Windows 11
-Kernel......... MirAI AI Builder Track
-User........... Rishyup Doliya
-Role........... B.Tech AI & DS Student
-Education...... CGC Landran, Mohali
-CGPA........... 6.5
-Languages...... Python | C | C++ | Java | R
-Database....... MySQL
-AI Stack....... Scikit-Learn | NLP | Computer Vision
-Data Stack..... Pandas | Power BI | Tableau | Excel
-Focus.......... Generative AI | Data Science | ML | Agentic AI
-Projects....... Pneumonia Detection | Sentiment Analysis | AI Health Assistant
-Internships.... Edunet Foundation | MirAI SCT
-Patents........ 5 Filed Innovations
-Status......... Learning • Building • Researching • Shipping
-Location....... Haryana, India
-Contact........ rishyup.doliya@gmail.com
-
-> SYSTEM STATUS
-> AI CORE............... ONLINE
-> LEARNING.............. ACTIVE
-> BUILDING PROJECTS..... YES
-> RESEARCH MODE.......... ENABLED
-> COFFEE LEVEL.......... ██████████ 100%
-'''
 
 <h1 align="center">Hi there, I'm Rishyup Doliya 👋</h1>
 <h3 align="center">AI & Data Science Undergraduate | Machine Learning • NLP • Data Analytics</h3>
@@ -47,7 +13,6 @@ Contact........ rishyup.doliya@gmail.com
 ### 🚀 About Me
 
 - 🎓 B.Tech in **Artificial Intelligence & Data Science**, CGC Landran, Mohali, Punjab (Expected 2027)
-- 🔭 Currently working as **AI Summer Intern** at **Mirai School of Technology, Gurugram**, exploring Data Science, Neural Networks, NLP, and Computer Vision
 - 🌱 Previously interned as an **AI/ML Intern** at **Edunet Foundation**, building end-to-end ML pipelines
 - 📝 Co-author of **5 filed patents** across AI, Healthcare, IoT, and Engineering domains
 - 🏆 **Smart India Hackathon (SIH) 2025** – Level 2 Qualifier
