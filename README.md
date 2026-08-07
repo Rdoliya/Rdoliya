@@ -34,107 +34,118 @@ Contact........ rishyup.doliya@gmail.com
 > COFFEE LEVEL.......... ██████████ 100%
 ```
 
-## 📊 GitHub Stats
+<h1 align="center">Hi there, I'm Rishyup Doliya 👋</h1>
+<h3 align="center">AI & Data Science Undergraduate | Machine Learning • NLP • Data Analytics</h3>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rdoliya\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rdoliya\&layout=compact\&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Rdoliya\&theme=tokyonight)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rdoliya\&theme=tokyo-night)
-
----
-
-## ⚡ Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python" />
-  <img src="https://skillicons.dev/icons?i=cpp" />
-  <img src="https://skillicons.dev/icons?i=java" />
-  <img src="https://skillicons.dev/icons?i=mysql" />
-  <img src="https://skillicons.dev/icons?i=git" />
-  <img src="https://skillicons.dev/icons?i=github" />
-  <img src="https://skillicons.dev/icons?i=vscode" />
-  <img src="https://skillicons.dev/icons?i=streamlit" />
+<p align="center">
+  <a href="https://linkedin.com/in/rishyup-doliya"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:rishyup.doliya@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Rdoliya"><img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
 ---
 
-## 🚀 Currently Learning
+### 🚀 About Me
 
-* Neural Networks
-* Natural Language Processing (NLP)
-* Computer Vision
-* Agentic AI Systems
-* Prompt Engineering
-* Advanced Streamlit Applications
-* AI-Powered Product Development
-
----
-
-## 📂 Featured Projects
-
-### 🎮 Multi-Modal Visual Novel
-
-Interactive AI storytelling engine with dynamic image generation, JSON-driven branching choices, and text-to-speech narration.
-
-### 🤖 AI Multiverse Chatbot
-
-Gemini-powered chatbot supporting multiple AI personalities with stateful conversation memory.
-
-### 🧠 Memory Vault Chatbot
-
-Stateful conversational AI application built with Streamlit Session State and Gemini API.
-
-### 🎨 AI Image Studio
-
-AI image generation platform using Pollinations AI with art styles, magic enhance, and surprise prompt features.
-
-### 🫁 Pneumonia Detection
-
-Machine learning and CNN-based medical imaging project for automated pneumonia detection.
-
-### 💬 Sentiment Analysis
-
-NLP-based sentiment classification system built with Python and machine learning techniques.
+- 🎓 B.Tech in **Artificial Intelligence & Data Science**, CGC Landran, Mohali, Punjab (Expected 2027)
+- 🔭 Currently working as **AI Summer Intern** at **Mirai School of Technology, Gurugram**, exploring Data Science, Neural Networks, NLP, and Computer Vision
+- 🌱 Previously interned as an **AI/ML Intern** at **Edunet Foundation**, building end-to-end ML pipelines
+- 📝 Co-author of **5 filed patents** across AI, Healthcare, IoT, and Engineering domains
+- 🏆 **Smart India Hackathon (SIH) 2025** – Level 2 Qualifier
+- 📚 Co-author of the book chapter *"CNN-Based Approaches for Pneumonia Detection in Medical Imaging"* (2026)
+- 💡 Passionate about applying AI/ML to solve real-world problems
 
 ---
 
-## 🏆 Research & Innovation
+### 🛠️ Tech Stack
 
-### 📚 Book Chapter
+**Languages**
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white"/>
+</p>
 
-**CNN-Based Approaches for Pneumonia Detection in Medical Imaging** (2026)
+**ML & AI**
+<p>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLP-4B8BBE?style=flat"/>
+<img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=flat"/>
+<img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=flat"/>
+</p>
 
-### 💡 Filed Patents
+**Databases & BI**
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white"/>
+</p>
 
-* Fuel Overflow Detection System (2024)
-* Hair Comb for Scalp Dryness Detection (2025)
-* Smart Bluetooth System (2025)
-* Integrated Motorcycle Stability System (2026)
-* Sun to Sync Circadian Metabolism Analyser (2026)
+**Tools**
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white"/>
+</p>
 
 ---
 
-## 📜 Certifications
+### 💼 Featured Projects
 
-* CS50P – Python by HarvardX (2024)
-* Machine Learning – DeepLearning.AI (2025)
-* Generative AI – Oracle (2025)
-* Agentic AI – Oracle (2026)
-* Data Analysis and Visualization – IBM (edX) (2026)
-
----
-
-## 🤝 Connect With Me
-
-* 💼 LinkedIn: [rishyup-doliya](https://www.linkedin.com/in/rishyup-doliya-833b352b0/)
-* 🧑‍💻 GitHub: [Rdoliya](https://github.com/Rdoliya)
-* 📧 Email: [rishyup.doliya@gmail.com](mailto:rishyup.doliya@gmail.com)
+| Project | Description | Tech Stack |
+|---|---|---|
+| **[ATS Resume Analyzer](https://github.com/Rdoliya)** | Full-stack web app that parses resumes, computes ATS compatibility scores, and delivers keyword-based improvement suggestions | Python, NLP, spaCy, Flask |
+| **[Sentiment Analysis System](https://github.com/Rdoliya)** | Text classification model (positive/negative/neutral) using tokenization, TF-IDF feature extraction, and ML classifiers | Python, NLP, TF-IDF, Scikit-learn |
+| **[HealthMitra – AI-Powered Health Assistant](https://github.com/Rdoliya)** | AI healthcare assistant using Gemini LLM for context-aware health responses, with secure auth via Firebase | Gemini LLM, Firebase, JavaScript |
+| **[Lumina – Student Mental Health Companion](https://github.com/Rdoliya)** | AI-powered mental health support app with real-time mood tracking, crisis keyword detection, and sentiment visualization | Python, Streamlit, VADER, Plotly |
 
 ---
 
-![Visitors](https://komarev.com/ghpvc/?username=Rdoliya\&color=blueviolet)
+### 📜 Certifications
+
+- CS50P – Harvard/edX
+- Oracle Agentic AI Professional
+- AWS Cloud Operations
+- Dell AI & ML Program
+- Data Analysis and Visualization – IBM
+
+---
+
+### 🏅 Achievements & Leadership
+
+- Co-author of **5 filed patents** across AI, Healthcare, IoT, and Engineering domains (2024–2025)
+- **SIH 2025** – Level 2 Qualifier
+- Student Coordinator – National Science Day 2025, Aqua Pie Day 2025, and ICIC Conference 2025
+- Co-author of book chapter: *CNN-Based Approaches for Pneumonia Detection in Medical Imaging* (2026)
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rdoliya&show_icons=true&theme=default" alt="Rishyup's GitHub stats" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rdoliya" alt="Rishyup's GitHub streak" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rdoliya&layout=compact" alt="Top Languages" height="165"/>
+</p>
+
+---
+
+### 📫 Let's Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/rishyup-doliya">LinkedIn</a> •
+  <a href="mailto:rishyup.doliya@gmail.com">Email</a> •
+  <a href="https://github.com/Rdoliya">GitHub</a>
+</p>
+
+<p align="center"><i>Open to opportunities in AI/ML, Data Science, and NLP roles.</i></p>![Visitors](https://komarev.com/ghpvc/?username=Rdoliya\&color=blueviolet)
 
 > *“Turning AI ideas into real-world applications, one project at a time.”*
