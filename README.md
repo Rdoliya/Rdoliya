@@ -168,19 +168,6 @@ AI-powered mental health support app with real-time mood tracking, crisis keywor
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rdoliya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Rishyup's GitHub stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rdoliya&theme=tokyonight&hide_border=true" alt="Rishyup's GitHub streak" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rdoliya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-trophies.vercel.app/?username=Rdoliya&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies"/>
-</p>
-
-<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rdoliya&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
 </p>
 
