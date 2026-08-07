@@ -1,6 +1,5 @@
 # 👋 Welcome to My Digital Workspace
 
-```text
 ██████╗ ██████╗  ██████╗ ██╗     ██╗██╗   ██╗ █████╗
 ██╔══██╗██╔══██╗██╔═══██╗██║     ██║╚██╗ ██╔╝██╔══██╗
 ██████╔╝██║  ██║██║   ██║██║     ██║ ╚████╔╝ ███████║
@@ -32,7 +31,7 @@ Contact........ rishyup.doliya@gmail.com
 > BUILDING PROJECTS..... YES
 > RESEARCH MODE.......... ENABLED
 > COFFEE LEVEL.......... ██████████ 100%
-```
+
 
 <h1 align="center">Hi there, I'm Rishyup Doliya 👋</h1>
 <h3 align="center">AI & Data Science Undergraduate | Machine Learning • NLP • Data Analytics</h3>
@@ -124,28 +123,4 @@ Contact........ rishyup.doliya@gmail.com
 - Co-author of book chapter: *CNN-Based Approaches for Pneumonia Detection in Medical Imaging* (2026)
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rdoliya&show_icons=true&theme=default" alt="Rishyup's GitHub stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rdoliya" alt="Rishyup's GitHub streak" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rdoliya&layout=compact" alt="Top Languages" height="165"/>
-</p>
-
----
-
-### 📫 Let's Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/rishyup-doliya">LinkedIn</a> •
-  <a href="mailto:rishyup.doliya@gmail.com">Email</a> •
-  <a href="https://github.com/Rdoliya">GitHub</a>
-</p>
-
-<p align="center"><i>Open to opportunities in AI/ML, Data Science, and NLP roles.</i></p>![Visitors](https://komarev.com/ghpvc/?username=Rdoliya\&color=blueviolet)
-
 > *“Turning AI ideas into real-world applications, one project at a time.”*
